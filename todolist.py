@@ -11,6 +11,7 @@ class ToDoList:
             with open(self.filename, "r") as f:
                 return json.load(f)
         return []
+    
 
     def save_tasks(self):
         with open(self.filename, "w") as f:
