@@ -8,8 +8,8 @@ It supports adding, viewing, completing, and deleting tasks with persistent stor
 - View tasks with status
 - Mark tasks as completed
 - Delete tasks
-- Save & load tasks from `tasks.json`
+- Save & load tasks from `tasks.json` 
 
-## How to Run
+## How to Run the code
 ```bash
 python todo.py
